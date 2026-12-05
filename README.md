@@ -19,6 +19,6 @@ My research focuses on **human-centered AI systems**, intelligent decision suppo
 
 ### 📢 Open Call for Papers – Guest Editor
 I am currently serving as Guest Editor for the Special Issue:
-* **[Mathematical Models, Algorithms and Optimization for Artificial Intelligence and Intelligent Information Systems]([https://mdpi.com](https://www.mdpi.com/journal/mathematics/special_issues/W0GWMQ0C1I))** in *Mathematics* (MDPI, Q1, SCIE & Scopus indexed).
+* **[Mathematical Models, Algorithms and Optimization for Artificial Intelligence and Intelligent Information Systems](https://www.mdpi.com/journal/mathematics/special_issues/W0GWMQ0C1I)** in *Mathematics* (MDPI, Q1, SCIE & Scopus indexed).
 * Submissions are welcome on algorithmic optimization, machine learning models, multi-agent systems, and intelligent decision support.
 
