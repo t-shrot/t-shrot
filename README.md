@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Tammar Shrot 👋
 
-<!--
-**t-shrot/t-shrot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Lecturer in the Department of Software Engineering at **Shamoon College of Engineering (SCE)**, Israel, and Head of the Engineering Artificial Intelligence Program.
 
-Here are some ideas to get you started:
+My research focuses on **human-centered AI systems**, intelligent decision support, ethical AI, operations research, and CS/engineering education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 📄 **[Download Full Curriculum Vitae (PDF)](./Tammar_Shrot_CV.pdf)**
+* 🆔 **ORCID:** [0000-0002-9611-2765](https://orcid.org)
+* 📧 **Contact:** tammash@sce.ac.il
+
+---
+
+### 📢 Open Call for Papers – Guest Editor
+I am currently serving as Guest Editor for the Special Issue:
+* **[Mathematical Models, Algorithms and Optimization for Artificial Intelligence and Intelligent Information Systems]([https://mdpi.com](https://www.mdpi.com/journal/mathematics/special_issues/W0GWMQ0C1I))** in *Mathematics* (MDPI, Q1, SCIE & Scopus indexed).
+* Submissions are welcome on algorithmic optimization, machine learning models, multi-agent systems, and intelligent decision support.
+
